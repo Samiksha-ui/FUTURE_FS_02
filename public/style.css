@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(120deg, #e3f2fd, #fce4ec);
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 40%;
+}
+
+button {
+  padding: 10px;
+  background: linear-gradient(90deg, #2196f3, #00c6ff);
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  font-weight: bold;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.pipeline {
+  display: flex;
+  gap: 10px;
+}
+
+.pipeline div {
+  flex: 1;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  min-height: 200px;
+}

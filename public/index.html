@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini CRM Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🚀 Client Lead Management System</h1>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="card form-card">
+    <h3>➕ Add New Lead</h3>
+    <input id="name" placeholder="Client Name">
+    <input id="email" placeholder="Client Email">
+    <button onclick="addLead()">Add Lead</button>
+  </div>
+
+  <div class="card">
+    <input id="search" onkeyup="filterLeads()" placeholder="🔎 Search leads...">
+  </div>
+
+  <h2>📋 Leads Dashboard</h2>
+  <div id="leads"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
