@@ -12,7 +12,21 @@
     "name": "Samiksha ",
     "email": "smilewithsamiksha@gmail.com",
     "source": "website",
+    "status": "contacted",
+    "notes": ""
+  },
+  {
+    "id": 1777828494623,
+    "name": "Siri",
+    "email": "siri03@gmail.com",
     "status": "new",
+    "notes": ""
+  },
+  {
+    "id": 1777828541683,
+    "name": "Maya",
+    "email": "Maya@gmail.com",
+    "status": "converted",
     "notes": ""
   }
 ]
